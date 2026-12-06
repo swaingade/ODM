@@ -1,0 +1,5 @@
+*.sql text eol=lf
+*.pks text eol=lf
+*.pkb text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
